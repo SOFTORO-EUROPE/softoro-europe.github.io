@@ -31,3 +31,9 @@ This update applies the exact approved SOFTORO logo artwork from the approved br
 - Replace illustrative Network Diagnostics visuals with genuine application screenshots.
 - Add legal company details, Privacy Policy and Terms of Use before collecting personal data or enabling analytics.
 - For scalable print and production use, create a professionally traced SVG master from the approved artwork and visually compare it against the approved board.
+
+## V3.3 — Conversion and hero refinement
+- Replaced the full-width headline highlight block with text-hugging inline highlight fragments on wrapped lines.
+- Made the homepage intro more concrete about the two audience paths.
+- Clarified and refined the two primary hero conversion buttons: software discovery and business enquiries.
+- Added hover and keyboard-focus states and full-width CTA buttons on mobile.
