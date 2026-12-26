@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M77 9H39L12 25v20l17 10 29-16 13 8v12L50 75H25v15h31l29-17V47L67 35 39 51 27 44V33l15-9h35z" fill="#B8E64A"/><path d="M12 45v20l38 23h18l17-10V56L68 41 50 51l22 13v4l-13 8H50L27 64V54z" fill="#202522"/><path d="M12 65v-9l38 23h9l13-8v-7L50 51l17-10 21 15v20L68 90H50z" fill="#899B8B"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="SOFTORO symbol">
+  <path d="M79 13H42L17 27v18l33 20 33-20V59L60 73H24"
+        fill="none" stroke="#B8E64A" stroke-width="14"
+        stroke-linecap="square" stroke-linejoin="bevel"/>
+  <path d="M83 43v20L60 77H42L17 61V45"
+        fill="none" stroke="#202522" stroke-width="14"
+        stroke-linecap="square" stroke-linejoin="bevel"/>
+  <path d="M17 61v-7l26 16h17l23-14v-7"
+        fill="none" stroke="#899B8B" stroke-width="8"
+        stroke-linecap="square" stroke-linejoin="bevel"/>
+</svg>
