@@ -1,10 +1,1 @@
-document.querySelectorAll(".year").forEach(el => el.textContent = new Date().getFullYear());
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav");
-if (toggle && nav) {
-  toggle.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.textContent = open ? "×" : "☰";
-  });
-}
+document.querySelectorAll('.year').forEach(e=>e.textContent=new Date().getFullYear());const b=document.querySelector('.menu'),n=document.querySelector('.nav');if(b&&n)b.addEventListener('click',()=>{let o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.textContent=o?'×':'☰'});
