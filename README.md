@@ -1,26 +1,9 @@
-# SOFTORO Europe — Website
+# SOFTORO Technical Minimalism Website V3
 
-Static multi-page website for the SOFTORO brand.
+Responsive multi-page GitHub Pages site using the approved graphite / technical grey / sage / tech lime palette.
 
-## Files
-- `index.html` — homepage
-- `software.html` — software portfolio and first product
-- `it-professionals.html` — professional audience and pilot enquiries
-- `business-solutions.html` — business enquiries
-- `about.html` — company approach
-- `contact.html` — contact routes
-- `assets/styles.css` — shared responsive styling
-- `assets/site.js` — mobile navigation and current year
+Pages: Home, Software, For IT Professionals, Business Solutions, About, Contact.
 
-## Publish with GitHub Pages
-1. Upload all files and folders to the root of the `softoro-europe.github.io` repository.
-2. Keep the existing Pages settings: `main` branch, `/ (root)`.
-3. Wait for the deployment to finish.
+Upload the contents of this folder to the root of `softoro-europe.github.io`, replacing previous HTML files and the `assets` folder. Keep GitHub Pages on `main` / root.
 
-## Before public launch
-- Verify that `hello@softoro.eu` exists and is monitored, or replace it everywhere.
-- Confirm the exact products, features, services and support commitments that SOFTORO is ready to provide.
-- Add legal business details, privacy notice, terms and any required cookie/privacy disclosures before collecting personal data or using analytics.
-- Configure `softoro.eu` DNS and GitHub Pages custom domain only after confirming domain registrar access.
-
-This site deliberately presents Network Diagnostics as in development and describes business support as an enquiry/discussion rather than promising unconfirmed service capacity.
+Before public launch: verify `hello@softoro.eu`; replace illustrative Network Diagnostics mockups with genuine screenshots; verify product feature claims; add legal company details, Privacy Policy and Terms of Use as appropriate. The SVG S mark is a provisional vector interpretation of the generated concept and should be refined before trademark filing or final production rollout.
