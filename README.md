@@ -1,9 +1,33 @@
-# SOFTORO Technical Minimalism Website V3
+# SOFTORO Website V3.2 — Approved Brand Integration
 
-Responsive multi-page GitHub Pages site using the approved graphite / technical grey / sage / tech lime palette.
+This update applies the exact approved SOFTORO logo artwork from the approved brand board to every page.
 
-Pages: Home, Software, For IT Professionals, Business Solutions, About, Contact.
+## Pages
+- index.html
+- software.html
+- it-professionals.html
+- business-solutions.html
+- about.html
+- contact.html
 
-Upload the contents of this folder to the root of `softoro-europe.github.io`, replacing previous HTML files and the `assets` folder. Keep GitHub Pages on `main` / root.
+## Brand assets
+- `assets/softoro-logo-approved.png` — exact approved primary lockup crop (symbol + SOFTORO + EUROPE).
+- `assets/softoro-favicon-approved.png` — favicon reference crop from the approved brand board.
+- `assets/styles.css` — shared design system with consistent logo sizing and repaired headline highlight spacing.
+- `assets/site.js` — existing mobile navigation behavior.
 
-Before public launch: verify `hello@softoro.eu`; replace illustrative Network Diagnostics mockups with genuine screenshots; verify product feature claims; add legal company details, Privacy Policy and Terms of Use as appropriate. The SVG S mark is a provisional vector interpretation of the generated concept and should be refined before trademark filing or final production rollout.
+## What changed
+- Replaced the previous improvised SVG mark and separate text wordmark in every page header.
+- Applied one consistent full logo lockup across all six pages.
+- Updated all page navigation to the same information architecture.
+- Used a white logo backing in the dark footer so the exact approved dark wordmark remains legible without altering the logo artwork.
+- Kept the approved source artwork unchanged; the logo is currently a high-resolution PNG crop, not a reconstructed vector.
+
+## Domain
+`CNAME` contains `softoro.eu`. Keep GitHub Pages configured to publish from `main` / root.
+
+## Before launch
+- Confirm `hello@softoro.eu` exists and is monitored.
+- Replace illustrative Network Diagnostics visuals with genuine application screenshots.
+- Add legal company details, Privacy Policy and Terms of Use before collecting personal data or enabling analytics.
+- For scalable print and production use, create a professionally traced SVG master from the approved artwork and visually compare it against the approved board.
