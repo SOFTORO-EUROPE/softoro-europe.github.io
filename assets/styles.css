@@ -11,3 +11,49 @@
   .brand img{width:148px;max-height:50px}
   .footer-logo-wrap img{width:145px;max-height:50px}
 }
+
+/* V3.3 — headline highlight and conversion CTA refinement */
+.hero h1 .highlight,
+.pagehero h1 .highlight{
+  display:inline;
+  background:var(--lime);
+  padding:.035em .14em .10em;
+  margin:0;
+  line-height:1.22;
+  box-decoration-break:clone;
+  -webkit-box-decoration-break:clone;
+  -webkit-text-decoration-skip: none;
+}
+.hero h1{line-height:1.17}
+.hero .actions{align-items:center;gap:13px;margin-top:30px}
+.hero .actions .btn{
+  min-height:49px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:15px;
+  padding:15px 20px;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.hero .actions .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(32,37,34,.12);
+}
+.hero .actions .btn:focus-visible,
+.nav a:focus-visible{
+  outline:3px solid var(--sage);
+  outline-offset:3px;
+}
+.hero .actions .btn.secondary{
+  background:transparent;
+  border-color:#aab4aa;
+}
+.hero .actions .btn.secondary:hover{
+  background:#fff;
+  border-color:var(--g);
+}
+@media(max-width:700px){
+  .hero h1{line-height:1.14}
+  .hero .actions{align-items:stretch}
+  .hero .actions .btn{width:100%}
+}
